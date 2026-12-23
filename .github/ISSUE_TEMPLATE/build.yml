@@ -2,18 +2,29 @@ name: 复刻记录 / Build report
 description: 分享你的硬件、安装版本和实际效果
 title: '[复刻] '
 body:
+  - type: markdown
+    attributes:
+      value: |
+        有哪些记录就填哪些，未知项可填“未知”。无需为了填写表单让机器人重新动作。
+        只附脱敏片段。请移除姓名、联系方式、账号、密钥、序列号、网络地址、个人路径、定位及公司资料，检查照片背景。
   - type: input
     id: version
-    attributes: {label: '发布版本 / Release tag', placeholder: '例如 v2026.10.27'}
+    attributes: {label: '发布版本或提交号', placeholder: '例如 v2026.10.27.1，也请注明参考的手册章节'}
     validations: {required: true}
+  - type: textarea
+    id: environment
+    attributes: {label: '板型、镜像与环境', description: 'RDK 型号和板卡修订、系统镜像及版本、架构、Python 和相关依赖版本。'}
   - type: textarea
     id: hardware
-    attributes: {label: '硬件与装载', description: '结构版本、舵机型号、供电、IMU、附件位置，以及相对本案例的改动。'}
+    attributes: {label: '硬件与装载', description: '飞特结构版本、舵机、转接板和 IMU 型号、接线方式及档位、附件位置，以及相对公开配置的改动。'}
     validations: {required: true}
   - type: textarea
+    id: power
+    attributes: {label: '供电方案', description: '单电源、双电池或其他方案，供电分支、稳压模块规格、是否全机载。区分标称值和实测值。'}
+  - type: textarea
     id: result
-    attributes: {label: '实际效果', description: '区分悬空/落地、单轮/多轮、是否需接住；附参数和经过检查的图片或视频。'}
+    attributes: {label: '实际效果', description: '注明离线演示、仿真或既有实机记录，以及成功次数与尝试次数。涉及实机时区分悬空或落地、单轮或多轮、是否需接住。'}
     validations: {required: true}
   - type: textarea
     id: lessons
-    attributes: {label: '遇到的问题与改进', description: '哪些步骤容易误解、哪些零件需要修改？'}
+    attributes: {label: '遇到的问题与改进', description: '如有失败，请写明步骤、预期与实际差异、首次异常附近的脱敏日志和排查结果。哪些步骤或零件可以改进？'}

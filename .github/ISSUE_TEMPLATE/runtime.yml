@@ -2,17 +2,33 @@ name: 运行问题 / Runtime issue
 description: 报告安装、读取、配置或动作执行问题
 title: '[运行] '
 body:
+  - type: markdown
+    attributes:
+      value: |
+        仅使用已有记录，未知项可填“未知”。无需为复现故障重新启动电机。
+        请移除姓名、联系方式、账号、密钥、设备序列号、网络地址、个人路径、定位及公司信息。请勿上传原始系统日志或未经检查的照片。
   - type: input
     id: version
-    attributes: {label: '版本、系统与 Python', placeholder: 'Release tag、系统版本、Python/NumPy/pyserial 版本'}
+    attributes: {label: '版本、系统与 Python', placeholder: 'Release 或提交号、系统镜像和架构、Python/NumPy/pyserial 版本'}
     validations: {required: true}
   - type: textarea
+    id: hardware
+    attributes: {label: '板型与供电（如适用）', description: 'RDK 型号和修订、转接板、IMU、接线与档位、飞特结构改动。供电是单电源、双电池或其他方案？注明分支、稳压模块、是否机载，区分标称值和实测值。'}
+  - type: textarea
     id: reproduce
-    attributes: {label: '重现步骤与预期结果', description: '使用了哪条命令/哪个按钮？DEMO 或真机？'}
+    attributes: {label: '重现步骤与预期结果', description: '离线演示、仿真或已有实机记录？从哪个相对目录开始，按什么顺序执行了哪些命令或按钮？请附手册章节、预期结果和成功次数 / 尝试次数。'}
     validations: {required: true}
   - type: textarea
     id: actual
-    attributes: {label: '实际现象与日志', description: '附完整错误、轮次/阶段、供电/结构/参数。删去凭据、私人路径、串口序列号与内网信息。', render: text}
+    attributes:
+      label: 实际现象与脱敏日志
+      description: 只贴首次异常附近的必要行，保留帧号、相对时间、阶段、字段名和错误类型。
+      placeholder: |
+        最后一次正常输出
+        首次异常及对应步骤
+        退出码或后续现象
+        尝试的排查与结果
+      render: text
     validations: {required: true}
   - type: textarea
     id: state
