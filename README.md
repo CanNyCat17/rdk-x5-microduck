@@ -1,10 +1,13 @@
 # RDK X5 Duck｜从零搭建一台机载机器鸭
 
-## 微信交流群 · RDK Duck 二群
+**已收录于第三方社区 [Faceduck 硬件目录 · RDK X5 Duck ↗](https://thefaceduck.com/projects/rdk-x5-duck)**　·　15 轴　·　[24 章复刻手册](docs/FULL_SOLUTION.md)
 
-**微信扫码加入 Duck Together 机器鸭共建群 2（二维码 11 月 26 日前有效）。** 如果扫不进去或二维码过期，也可以到[地瓜社区原帖](https://forum.d-robotics.cc/t/topic/35728/1)或[仓库 Issues](https://github.com/CanNyCat17/rdk-x5-microduck/issues)联系我（[CanNyCat17](https://github.com/CanNyCat17)）。
+基于 [Pollen Robotics Microduck](https://github.com/pollen-robotics/microduck) 原型与 [fanhao375 飞特版结构](https://github.com/fanhao375/microduck-replica-cad)，由 CanNyCat 在团队支持下主导 RDK X5 整机集成与调试。
 
-<img src="docs/images/duck-wechat-group-2.png" alt="RDK Duck 二群微信入群二维码" width="320">
+- **看实拍**　[双电池全机载短距离前进](progress/2026-10-23/README.md)采用历史目标片段与分段颈部控制。稳定行走与实机 RL 闭环仍待验证。
+- **无硬件体验**　[预览控制流程](DEPLOYMENT.md#4-无硬件验证与页面预览) · [用 Python 分析真实日志](tools/telemetry/README.md) · [查看目标与回读曲线](tools/telemetry/examples/telemetry.svg)
+- **核对硬件差异**　对照[双电池配置](docs/PROTOTYPE_CONFIGURATION.md)与[单电源样机](docs/CURRENT_PROTOTYPE.md)。后者已验证 2S 航模电池与 5V UBEC 供电方案，行走结果分开记录。
+- **反馈复刻问题**　在 [Issues](https://github.com/CanNyCat17/rdk-x5-microduck/issues/new/choose) 或[地瓜社区原帖](https://forum.d-robotics.cc/t/topic/35728/1)附上版本、供电、失败步骤和脱敏日志。
 
 ![RDK X5 Duck最新封面：航模电池方案验证成功](docs/images/duck-hero-20261106.png)
 
@@ -97,7 +100,7 @@ python app.py --demo --port 9194
 
 推荐复刻使用上方固定Release；`main`为开发分支。[历史研发记录](BUILD_LOG.md)、[踩坑经验](PITFALLS.md)、[9月源码归档](microduck-source-20260929.zip)保留供研究，新部署统一进入 `software/`。
 
-**目标：在2026 DDC／地瓜机器人黑客松前完成行走演示及相关拓展，项目目标日期为2026-12-04。RDK X5采用外挂方案，暂不推进翻跟头等高冲击动作。**
+2026-12-04 为此前计划的演示目标日期，实际进展以[实机记录](progress/2026-10-23/README.md)和[样机说明](docs/CURRENT_PROTOTYPE.md)为准。RDK X5 采用外挂方案，暂不推进翻跟头等高冲击动作。
 
 ## 南瓜鸭活动副线已结项 · 2026-10-30
 
