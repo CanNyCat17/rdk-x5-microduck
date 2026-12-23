@@ -1,0 +1,104 @@
+{
+  "total_frames": 400,
+  "overall": {
+    "samples": 41,
+    "mean_abs_error": 4.7317,
+    "max_abs_error": 15,
+    "max_error_frames": [
+      230
+    ],
+    "min_voltage_field": 3.7,
+    "min_voltage_frames": [
+      190
+    ]
+  },
+  "phases": {
+    "PREPARE_EXACT_R3": {
+      "samples": 15,
+      "mean_abs_error": 6,
+      "max_abs_error": 6,
+      "max_error_frames": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110,
+        120,
+        130,
+        140
+      ],
+      "min_voltage_field": 4.7,
+      "min_voltage_frames": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110,
+        120,
+        130,
+        140
+      ]
+    },
+    "EXACT_SENT_TARGET_PREFIX": {
+      "samples": 10,
+      "mean_abs_error": 7.8,
+      "max_abs_error": 15,
+      "max_error_frames": [
+        230
+      ],
+      "min_voltage_field": 3.7,
+      "min_voltage_frames": [
+        190
+      ]
+    },
+    "GENERATED_SMOOTH_R3": {
+      "samples": 10,
+      "mean_abs_error": 1.4,
+      "max_abs_error": 5,
+      "max_error_frames": [
+        250
+      ],
+      "min_voltage_field": 4.3,
+      "min_voltage_frames": [
+        250
+      ]
+    },
+    "FINAL_R3_HOLD": {
+      "samples": 6,
+      "mean_abs_error": 2,
+      "max_abs_error": 2,
+      "max_error_frames": [
+        350,
+        360,
+        370,
+        380,
+        390,
+        399
+      ],
+      "min_voltage_field": 4.8,
+      "min_voltage_frames": [
+        350,
+        360,
+        370,
+        380,
+        390,
+        399
+      ]
+    }
+  },
+  "notes": []
+}

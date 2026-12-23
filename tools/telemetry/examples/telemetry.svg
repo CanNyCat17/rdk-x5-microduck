@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 920" width="1200" height="920" role="img" aria-labelledby="title description">
+<title id="title">RDK X5 Duck · 颈部目标与回读</title>
+<desc id="description">400 帧中的 41 个稀疏采样点。依次为颈部计数、绝对差、最低电压字段。</desc>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}circle:hover{stroke:#10283e;stroke-width:2;r:5px}</style>
+<rect width="1200" height="920" fill="white"/>
+<text x="46.00" y="43.00" fill="#007969" font-size="16" text-anchor="start" font-weight="700">RDK X5   /   DUCK     ·     TELEMETRY</text>
+<text x="46.00" y="89.00" fill="#143553" font-size="35" text-anchor="start" font-weight="700">颈部目标与回读</text>
+<text x="1146.00" y="49.00" fill="#143553" font-size="21" text-anchor="end" font-weight="700">41 个稀疏采样点   /   日志声明 400 帧</text>
+<text x="1146.00" y="85.00" fill="#486479" font-size="18" text-anchor="end" font-weight="400">按采样点等权    ·    平均绝对差 4.7317 个原始计数</text>
+<line x1="46.00" y1="112.00" x2="1146.00" y2="112.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="46.00" y="148.00" fill="#143553" font-size="20" text-anchor="start" font-weight="700">01   颈部位置   /   原始计数</text>
+<line x1="888.00" y1="141.00" x2="920.00" y2="141.00" stroke="#143553" stroke-width="3"/>
+<text x="930.00" y="147.00" fill="#143553" font-size="17" text-anchor="start" font-weight="400">目标</text>
+<line x1="1030.00" y1="141.00" x2="1062.00" y2="141.00" stroke="#007969" stroke-width="3"/>
+<text x="1072.00" y="147.00" fill="#007969" font-size="17" text-anchor="start" font-weight="400">回读</text>
+<text x="46.00" y="438.00" fill="#143553" font-size="20" text-anchor="start" font-weight="700">02   目标与回读的绝对差   /   原始计数</text>
+<text x="46.00" y="647.00" fill="#143553" font-size="20" text-anchor="start" font-weight="700">03   minimum_voltage   /   日志字段值</text>
+<rect x="122.00" y="196" width="384.96" height="198" fill="#f1f6fa"/>
+<text x="314.48" y="183.00" fill="#007969" font-size="15" text-anchor="middle" font-weight="600">准备</text>
+<rect x="506.96" y="196" width="256.64" height="198" fill="#e6f6f0"/>
+<text x="635.28" y="183.00" fill="#007969" font-size="15" text-anchor="middle" font-weight="600">原始目标前段</text>
+<rect x="763.60" y="196" width="256.64" height="198" fill="#f1f6fa"/>
+<text x="891.92" y="183.00" fill="#007969" font-size="15" text-anchor="middle" font-weight="600">平滑过渡</text>
+<rect x="1020.25" y="196" width="125.75" height="198" fill="#e6f6f0"/>
+<text x="1083.12" y="183.00" fill="#007969" font-size="15" text-anchor="middle" font-weight="600">保持</text>
+<line x1="122.00" y1="196.00" x2="122.00" y2="394.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="250.32" y1="196.00" x2="250.32" y2="394.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="378.64" y1="196.00" x2="378.64" y2="394.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="506.96" y1="196.00" x2="506.96" y2="394.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="635.28" y1="196.00" x2="635.28" y2="394.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="763.60" y1="196.00" x2="763.60" y2="394.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="891.92" y1="196.00" x2="891.92" y2="394.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="1020.25" y1="196.00" x2="1020.25" y2="394.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="1146.00" y1="196.00" x2="1146.00" y2="394.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="122.00" y1="394.00" x2="1146.00" y2="394.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="399.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">2840</text>
+<line x1="122.00" y1="361.00" x2="1146.00" y2="361.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="366.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">2860</text>
+<line x1="122.00" y1="328.00" x2="1146.00" y2="328.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="333.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">2880</text>
+<line x1="122.00" y1="295.00" x2="1146.00" y2="295.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="300.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">2900</text>
+<line x1="122.00" y1="262.00" x2="1146.00" y2="262.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="267.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">2920</text>
+<line x1="122.00" y1="229.00" x2="1146.00" y2="229.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="234.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">2940</text>
+<line x1="122.00" y1="196.00" x2="1146.00" y2="196.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="201.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">2960</text>
+<polyline fill="none" stroke="#143553" stroke-linejoin="round" stroke-width="2.5" points="122.00,219.10 147.66,219.10 173.33,219.10 198.99,219.10 224.66,219.10 250.32,219.10 275.98,219.10 301.65,219.10 327.31,219.10 352.98,219.10 378.64,219.10 404.31,219.10 429.97,219.10 455.63,219.10 481.30,219.10 506.96,227.35 532.63,230.65 558.29,285.10 583.95,276.85 609.62,299.95 635.28,309.85 660.95,375.85 686.61,394.00 712.28,377.50 737.94,334.60 763.60,321.40 789.27,318.10 814.93,309.85 840.60,298.30 866.26,283.45 891.92,268.60 917.59,253.75 943.25,240.55 968.92,229.00 994.58,220.75 1020.25,219.10 1045.91,219.10 1071.57,219.10 1097.24,219.10 1122.90,219.10 1146.00,219.10"/>
+<circle data-frame="0" cx="122.00" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 0 · 0.023 s · PREPARE_EXACT_R3 · 目标 2946</title></circle>
+<circle data-frame="10" cx="147.66" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 10 · 0.249 s · PREPARE_EXACT_R3 · 目标 2946</title></circle>
+<circle data-frame="20" cx="173.33" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 20 · 0.474 s · PREPARE_EXACT_R3 · 目标 2946</title></circle>
+<circle data-frame="30" cx="198.99" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 30 · 0.702 s · PREPARE_EXACT_R3 · 目标 2946</title></circle>
+<circle data-frame="40" cx="224.66" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 40 · 0.926 s · PREPARE_EXACT_R3 · 目标 2946</title></circle>
+<circle data-frame="50" cx="250.32" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 50 · 1.152 s · PREPARE_EXACT_R3 · 目标 2946</title></circle>
+<circle data-frame="60" cx="275.98" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 60 · 1.377 s · PREPARE_EXACT_R3 · 目标 2946</title></circle>
+<circle data-frame="70" cx="301.65" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 70 · 1.603 s · PREPARE_EXACT_R3 · 目标 2946</title></circle>
+<circle data-frame="80" cx="327.31" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 80 · 1.830 s · PREPARE_EXACT_R3 · 目标 2946</title></circle>
+<circle data-frame="90" cx="352.98" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 90 · 2.055 s · PREPARE_EXACT_R3 · 目标 2946</title></circle>
+<circle data-frame="100" cx="378.64" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 100 · 2.280 s · PREPARE_EXACT_R3 · 目标 2946</title></circle>
+<circle data-frame="110" cx="404.31" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 110 · 2.504 s · PREPARE_EXACT_R3 · 目标 2946</title></circle>
+<circle data-frame="120" cx="429.97" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 120 · 2.729 s · PREPARE_EXACT_R3 · 目标 2946</title></circle>
+<circle data-frame="130" cx="455.63" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 130 · 2.954 s · PREPARE_EXACT_R3 · 目标 2946</title></circle>
+<circle data-frame="140" cx="481.30" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 140 · 3.178 s · PREPARE_EXACT_R3 · 目标 2946</title></circle>
+<circle data-frame="150" cx="506.96" cy="227.35" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 150 · 3.410 s · EXACT_SENT_TARGET_PREFIX · 目标 2941</title></circle>
+<circle data-frame="160" cx="532.63" cy="230.65" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 160 · 3.633 s · EXACT_SENT_TARGET_PREFIX · 目标 2939</title></circle>
+<circle data-frame="170" cx="558.29" cy="285.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 170 · 3.854 s · EXACT_SENT_TARGET_PREFIX · 目标 2906</title></circle>
+<circle data-frame="180" cx="583.95" cy="276.85" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 180 · 4.077 s · EXACT_SENT_TARGET_PREFIX · 目标 2911</title></circle>
+<circle data-frame="190" cx="609.62" cy="299.95" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 190 · 4.300 s · EXACT_SENT_TARGET_PREFIX · 目标 2897</title></circle>
+<circle data-frame="200" cx="635.28" cy="309.85" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 200 · 4.522 s · EXACT_SENT_TARGET_PREFIX · 目标 2891</title></circle>
+<circle data-frame="210" cx="660.95" cy="375.85" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 210 · 4.742 s · EXACT_SENT_TARGET_PREFIX · 目标 2851</title></circle>
+<circle data-frame="220" cx="686.61" cy="394.00" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 220 · 4.964 s · EXACT_SENT_TARGET_PREFIX · 目标 2840</title></circle>
+<circle data-frame="230" cx="712.28" cy="377.50" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 230 · 5.186 s · EXACT_SENT_TARGET_PREFIX · 目标 2850</title></circle>
+<circle data-frame="240" cx="737.94" cy="334.60" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 240 · 5.409 s · EXACT_SENT_TARGET_PREFIX · 目标 2876</title></circle>
+<circle data-frame="250" cx="763.60" cy="321.40" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 250 · 5.630 s · GENERATED_SMOOTH_R3 · 目标 2884</title></circle>
+<circle data-frame="260" cx="789.27" cy="318.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 260 · 5.845 s · GENERATED_SMOOTH_R3 · 目标 2886</title></circle>
+<circle data-frame="270" cx="814.93" cy="309.85" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 270 · 6.059 s · GENERATED_SMOOTH_R3 · 目标 2891</title></circle>
+<circle data-frame="280" cx="840.60" cy="298.30" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 280 · 6.275 s · GENERATED_SMOOTH_R3 · 目标 2898</title></circle>
+<circle data-frame="290" cx="866.26" cy="283.45" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 290 · 6.492 s · GENERATED_SMOOTH_R3 · 目标 2907</title></circle>
+<circle data-frame="300" cx="891.92" cy="268.60" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 300 · 6.705 s · GENERATED_SMOOTH_R3 · 目标 2916</title></circle>
+<circle data-frame="310" cx="917.59" cy="253.75" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 310 · 6.920 s · GENERATED_SMOOTH_R3 · 目标 2925</title></circle>
+<circle data-frame="320" cx="943.25" cy="240.55" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 320 · 7.135 s · GENERATED_SMOOTH_R3 · 目标 2933</title></circle>
+<circle data-frame="330" cx="968.92" cy="229.00" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 330 · 7.349 s · GENERATED_SMOOTH_R3 · 目标 2940</title></circle>
+<circle data-frame="340" cx="994.58" cy="220.75" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 340 · 7.563 s · GENERATED_SMOOTH_R3 · 目标 2945</title></circle>
+<circle data-frame="350" cx="1020.25" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 350 · 7.778 s · FINAL_R3_HOLD · 目标 2946</title></circle>
+<circle data-frame="360" cx="1045.91" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 360 · 7.993 s · FINAL_R3_HOLD · 目标 2946</title></circle>
+<circle data-frame="370" cx="1071.57" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 370 · 8.208 s · FINAL_R3_HOLD · 目标 2946</title></circle>
+<circle data-frame="380" cx="1097.24" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 380 · 8.421 s · FINAL_R3_HOLD · 目标 2946</title></circle>
+<circle data-frame="390" cx="1122.90" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 390 · 8.636 s · FINAL_R3_HOLD · 目标 2946</title></circle>
+<circle data-frame="399" cx="1146.00" cy="219.10" r="3.6" fill="#143553" stroke="white" stroke-width="1"><title>帧 399 · 8.829 s · FINAL_R3_HOLD · 目标 2946</title></circle>
+<polyline fill="none" stroke="#007969" stroke-linejoin="round" stroke-width="2.5" points="122.00,209.20 147.66,209.20 173.33,209.20 198.99,209.20 224.66,209.20 250.32,209.20 275.98,209.20 301.65,209.20 327.31,209.20 352.98,209.20 378.64,209.20 404.31,209.20 429.97,209.20 455.63,209.20 481.30,209.20 506.96,209.20 532.63,219.10 558.29,278.50 583.95,291.70 609.62,313.15 635.28,316.45 660.95,362.65 686.61,390.70 712.28,352.75 737.94,351.10 763.60,329.65 789.27,316.45 814.93,308.20 840.60,296.65 866.26,285.10 891.92,268.60 917.59,255.40 943.25,238.90 968.92,225.70 994.58,219.10 1020.25,215.80 1045.91,215.80 1071.57,215.80 1097.24,215.80 1122.90,215.80 1146.00,215.80"/>
+<circle data-frame="0" cx="122.00" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 0 · 0.023 s · PREPARE_EXACT_R3 · 回读 2952</title></circle>
+<circle data-frame="10" cx="147.66" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 10 · 0.249 s · PREPARE_EXACT_R3 · 回读 2952</title></circle>
+<circle data-frame="20" cx="173.33" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 20 · 0.474 s · PREPARE_EXACT_R3 · 回读 2952</title></circle>
+<circle data-frame="30" cx="198.99" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 30 · 0.702 s · PREPARE_EXACT_R3 · 回读 2952</title></circle>
+<circle data-frame="40" cx="224.66" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 40 · 0.926 s · PREPARE_EXACT_R3 · 回读 2952</title></circle>
+<circle data-frame="50" cx="250.32" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 50 · 1.152 s · PREPARE_EXACT_R3 · 回读 2952</title></circle>
+<circle data-frame="60" cx="275.98" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 60 · 1.377 s · PREPARE_EXACT_R3 · 回读 2952</title></circle>
+<circle data-frame="70" cx="301.65" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 70 · 1.603 s · PREPARE_EXACT_R3 · 回读 2952</title></circle>
+<circle data-frame="80" cx="327.31" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 80 · 1.830 s · PREPARE_EXACT_R3 · 回读 2952</title></circle>
+<circle data-frame="90" cx="352.98" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 90 · 2.055 s · PREPARE_EXACT_R3 · 回读 2952</title></circle>
+<circle data-frame="100" cx="378.64" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 100 · 2.280 s · PREPARE_EXACT_R3 · 回读 2952</title></circle>
+<circle data-frame="110" cx="404.31" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 110 · 2.504 s · PREPARE_EXACT_R3 · 回读 2952</title></circle>
+<circle data-frame="120" cx="429.97" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 120 · 2.729 s · PREPARE_EXACT_R3 · 回读 2952</title></circle>
+<circle data-frame="130" cx="455.63" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 130 · 2.954 s · PREPARE_EXACT_R3 · 回读 2952</title></circle>
+<circle data-frame="140" cx="481.30" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 140 · 3.178 s · PREPARE_EXACT_R3 · 回读 2952</title></circle>
+<circle data-frame="150" cx="506.96" cy="209.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 150 · 3.410 s · EXACT_SENT_TARGET_PREFIX · 回读 2952</title></circle>
+<circle data-frame="160" cx="532.63" cy="219.10" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 160 · 3.633 s · EXACT_SENT_TARGET_PREFIX · 回读 2946</title></circle>
+<circle data-frame="170" cx="558.29" cy="278.50" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 170 · 3.854 s · EXACT_SENT_TARGET_PREFIX · 回读 2910</title></circle>
+<circle data-frame="180" cx="583.95" cy="291.70" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 180 · 4.077 s · EXACT_SENT_TARGET_PREFIX · 回读 2902</title></circle>
+<circle data-frame="190" cx="609.62" cy="313.15" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 190 · 4.300 s · EXACT_SENT_TARGET_PREFIX · 回读 2889</title></circle>
+<circle data-frame="200" cx="635.28" cy="316.45" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 200 · 4.522 s · EXACT_SENT_TARGET_PREFIX · 回读 2887</title></circle>
+<circle data-frame="210" cx="660.95" cy="362.65" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 210 · 4.742 s · EXACT_SENT_TARGET_PREFIX · 回读 2859</title></circle>
+<circle data-frame="220" cx="686.61" cy="390.70" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 220 · 4.964 s · EXACT_SENT_TARGET_PREFIX · 回读 2842</title></circle>
+<circle data-frame="230" cx="712.28" cy="352.75" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 230 · 5.186 s · EXACT_SENT_TARGET_PREFIX · 回读 2865</title></circle>
+<circle data-frame="240" cx="737.94" cy="351.10" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 240 · 5.409 s · EXACT_SENT_TARGET_PREFIX · 回读 2866</title></circle>
+<circle data-frame="250" cx="763.60" cy="329.65" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 250 · 5.630 s · GENERATED_SMOOTH_R3 · 回读 2879</title></circle>
+<circle data-frame="260" cx="789.27" cy="316.45" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 260 · 5.845 s · GENERATED_SMOOTH_R3 · 回读 2887</title></circle>
+<circle data-frame="270" cx="814.93" cy="308.20" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 270 · 6.059 s · GENERATED_SMOOTH_R3 · 回读 2892</title></circle>
+<circle data-frame="280" cx="840.60" cy="296.65" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 280 · 6.275 s · GENERATED_SMOOTH_R3 · 回读 2899</title></circle>
+<circle data-frame="290" cx="866.26" cy="285.10" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 290 · 6.492 s · GENERATED_SMOOTH_R3 · 回读 2906</title></circle>
+<circle data-frame="300" cx="891.92" cy="268.60" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 300 · 6.705 s · GENERATED_SMOOTH_R3 · 回读 2916</title></circle>
+<circle data-frame="310" cx="917.59" cy="255.40" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 310 · 6.920 s · GENERATED_SMOOTH_R3 · 回读 2924</title></circle>
+<circle data-frame="320" cx="943.25" cy="238.90" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 320 · 7.135 s · GENERATED_SMOOTH_R3 · 回读 2934</title></circle>
+<circle data-frame="330" cx="968.92" cy="225.70" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 330 · 7.349 s · GENERATED_SMOOTH_R3 · 回读 2942</title></circle>
+<circle data-frame="340" cx="994.58" cy="219.10" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 340 · 7.563 s · GENERATED_SMOOTH_R3 · 回读 2946</title></circle>
+<circle data-frame="350" cx="1020.25" cy="215.80" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 350 · 7.778 s · FINAL_R3_HOLD · 回读 2948</title></circle>
+<circle data-frame="360" cx="1045.91" cy="215.80" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 360 · 7.993 s · FINAL_R3_HOLD · 回读 2948</title></circle>
+<circle data-frame="370" cx="1071.57" cy="215.80" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 370 · 8.208 s · FINAL_R3_HOLD · 回读 2948</title></circle>
+<circle data-frame="380" cx="1097.24" cy="215.80" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 380 · 8.421 s · FINAL_R3_HOLD · 回读 2948</title></circle>
+<circle data-frame="390" cx="1122.90" cy="215.80" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 390 · 8.636 s · FINAL_R3_HOLD · 回读 2948</title></circle>
+<circle data-frame="399" cx="1146.00" cy="215.80" r="3.6" fill="#007969" stroke="white" stroke-width="1"><title>帧 399 · 8.829 s · FINAL_R3_HOLD · 回读 2948</title></circle>
+<rect x="122.00" y="462" width="384.96" height="136" fill="#f1f6fa"/>
+<rect x="506.96" y="462" width="256.64" height="136" fill="#e6f6f0"/>
+<rect x="763.60" y="462" width="256.64" height="136" fill="#f1f6fa"/>
+<rect x="1020.25" y="462" width="125.75" height="136" fill="#e6f6f0"/>
+<line x1="122.00" y1="462.00" x2="122.00" y2="598.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="250.32" y1="462.00" x2="250.32" y2="598.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="378.64" y1="462.00" x2="378.64" y2="598.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="506.96" y1="462.00" x2="506.96" y2="598.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="635.28" y1="462.00" x2="635.28" y2="598.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="763.60" y1="462.00" x2="763.60" y2="598.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="891.92" y1="462.00" x2="891.92" y2="598.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="1020.25" y1="462.00" x2="1020.25" y2="598.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="1146.00" y1="462.00" x2="1146.00" y2="598.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="122.00" y1="598.00" x2="1146.00" y2="598.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="603.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">0</text>
+<line x1="122.00" y1="564.00" x2="1146.00" y2="564.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="569.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">4</text>
+<line x1="122.00" y1="530.00" x2="1146.00" y2="530.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="535.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">8</text>
+<line x1="122.00" y1="496.00" x2="1146.00" y2="496.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="501.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">12</text>
+<line x1="122.00" y1="462.00" x2="1146.00" y2="462.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="467.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">16</text>
+<polyline fill="none" stroke="#bb4a1e" stroke-linejoin="round" stroke-width="2.5" points="122.00,547.00 147.66,547.00 173.33,547.00 198.99,547.00 224.66,547.00 250.32,547.00 275.98,547.00 301.65,547.00 327.31,547.00 352.98,547.00 378.64,547.00 404.31,547.00 429.97,547.00 455.63,547.00 481.30,547.00 506.96,504.50 532.63,538.50 558.29,564.00 583.95,521.50 609.62,530.00 635.28,564.00 660.95,530.00 686.61,581.00 712.28,470.50 737.94,513.00 763.60,555.50 789.27,589.50 814.93,589.50 840.60,589.50 866.26,589.50 891.92,598.00 917.59,589.50 943.25,589.50 968.92,581.00 994.58,589.50 1020.25,581.00 1045.91,581.00 1071.57,581.00 1097.24,581.00 1122.90,581.00 1146.00,581.00"/>
+<circle data-frame="0" cx="122.00" cy="547.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 0 · 0.023 s · PREPARE_EXACT_R3 · 绝对差 6</title></circle>
+<circle data-frame="10" cx="147.66" cy="547.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 10 · 0.249 s · PREPARE_EXACT_R3 · 绝对差 6</title></circle>
+<circle data-frame="20" cx="173.33" cy="547.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 20 · 0.474 s · PREPARE_EXACT_R3 · 绝对差 6</title></circle>
+<circle data-frame="30" cx="198.99" cy="547.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 30 · 0.702 s · PREPARE_EXACT_R3 · 绝对差 6</title></circle>
+<circle data-frame="40" cx="224.66" cy="547.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 40 · 0.926 s · PREPARE_EXACT_R3 · 绝对差 6</title></circle>
+<circle data-frame="50" cx="250.32" cy="547.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 50 · 1.152 s · PREPARE_EXACT_R3 · 绝对差 6</title></circle>
+<circle data-frame="60" cx="275.98" cy="547.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 60 · 1.377 s · PREPARE_EXACT_R3 · 绝对差 6</title></circle>
+<circle data-frame="70" cx="301.65" cy="547.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 70 · 1.603 s · PREPARE_EXACT_R3 · 绝对差 6</title></circle>
+<circle data-frame="80" cx="327.31" cy="547.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 80 · 1.830 s · PREPARE_EXACT_R3 · 绝对差 6</title></circle>
+<circle data-frame="90" cx="352.98" cy="547.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 90 · 2.055 s · PREPARE_EXACT_R3 · 绝对差 6</title></circle>
+<circle data-frame="100" cx="378.64" cy="547.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 100 · 2.280 s · PREPARE_EXACT_R3 · 绝对差 6</title></circle>
+<circle data-frame="110" cx="404.31" cy="547.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 110 · 2.504 s · PREPARE_EXACT_R3 · 绝对差 6</title></circle>
+<circle data-frame="120" cx="429.97" cy="547.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 120 · 2.729 s · PREPARE_EXACT_R3 · 绝对差 6</title></circle>
+<circle data-frame="130" cx="455.63" cy="547.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 130 · 2.954 s · PREPARE_EXACT_R3 · 绝对差 6</title></circle>
+<circle data-frame="140" cx="481.30" cy="547.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 140 · 3.178 s · PREPARE_EXACT_R3 · 绝对差 6</title></circle>
+<circle data-frame="150" cx="506.96" cy="504.50" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 150 · 3.410 s · EXACT_SENT_TARGET_PREFIX · 绝对差 11</title></circle>
+<circle data-frame="160" cx="532.63" cy="538.50" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 160 · 3.633 s · EXACT_SENT_TARGET_PREFIX · 绝对差 7</title></circle>
+<circle data-frame="170" cx="558.29" cy="564.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 170 · 3.854 s · EXACT_SENT_TARGET_PREFIX · 绝对差 4</title></circle>
+<circle data-frame="180" cx="583.95" cy="521.50" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 180 · 4.077 s · EXACT_SENT_TARGET_PREFIX · 绝对差 9</title></circle>
+<circle data-frame="190" cx="609.62" cy="530.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 190 · 4.300 s · EXACT_SENT_TARGET_PREFIX · 绝对差 8</title></circle>
+<circle data-frame="200" cx="635.28" cy="564.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 200 · 4.522 s · EXACT_SENT_TARGET_PREFIX · 绝对差 4</title></circle>
+<circle data-frame="210" cx="660.95" cy="530.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 210 · 4.742 s · EXACT_SENT_TARGET_PREFIX · 绝对差 8</title></circle>
+<circle data-frame="220" cx="686.61" cy="581.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 220 · 4.964 s · EXACT_SENT_TARGET_PREFIX · 绝对差 2</title></circle>
+<circle data-frame="230" cx="712.28" cy="470.50" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 230 · 5.186 s · EXACT_SENT_TARGET_PREFIX · 绝对差 15</title></circle>
+<circle data-frame="240" cx="737.94" cy="513.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 240 · 5.409 s · EXACT_SENT_TARGET_PREFIX · 绝对差 10</title></circle>
+<circle data-frame="250" cx="763.60" cy="555.50" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 250 · 5.630 s · GENERATED_SMOOTH_R3 · 绝对差 5</title></circle>
+<circle data-frame="260" cx="789.27" cy="589.50" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 260 · 5.845 s · GENERATED_SMOOTH_R3 · 绝对差 1</title></circle>
+<circle data-frame="270" cx="814.93" cy="589.50" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 270 · 6.059 s · GENERATED_SMOOTH_R3 · 绝对差 1</title></circle>
+<circle data-frame="280" cx="840.60" cy="589.50" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 280 · 6.275 s · GENERATED_SMOOTH_R3 · 绝对差 1</title></circle>
+<circle data-frame="290" cx="866.26" cy="589.50" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 290 · 6.492 s · GENERATED_SMOOTH_R3 · 绝对差 1</title></circle>
+<circle data-frame="300" cx="891.92" cy="598.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 300 · 6.705 s · GENERATED_SMOOTH_R3 · 绝对差 0</title></circle>
+<circle data-frame="310" cx="917.59" cy="589.50" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 310 · 6.920 s · GENERATED_SMOOTH_R3 · 绝对差 1</title></circle>
+<circle data-frame="320" cx="943.25" cy="589.50" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 320 · 7.135 s · GENERATED_SMOOTH_R3 · 绝对差 1</title></circle>
+<circle data-frame="330" cx="968.92" cy="581.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 330 · 7.349 s · GENERATED_SMOOTH_R3 · 绝对差 2</title></circle>
+<circle data-frame="340" cx="994.58" cy="589.50" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 340 · 7.563 s · GENERATED_SMOOTH_R3 · 绝对差 1</title></circle>
+<circle data-frame="350" cx="1020.25" cy="581.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 350 · 7.778 s · FINAL_R3_HOLD · 绝对差 2</title></circle>
+<circle data-frame="360" cx="1045.91" cy="581.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 360 · 7.993 s · FINAL_R3_HOLD · 绝对差 2</title></circle>
+<circle data-frame="370" cx="1071.57" cy="581.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 370 · 8.208 s · FINAL_R3_HOLD · 绝对差 2</title></circle>
+<circle data-frame="380" cx="1097.24" cy="581.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 380 · 8.421 s · FINAL_R3_HOLD · 绝对差 2</title></circle>
+<circle data-frame="390" cx="1122.90" cy="581.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 390 · 8.636 s · FINAL_R3_HOLD · 绝对差 2</title></circle>
+<circle data-frame="399" cx="1146.00" cy="581.00" r="3.6" fill="#bb4a1e" stroke="white" stroke-width="1"><title>帧 399 · 8.829 s · FINAL_R3_HOLD · 绝对差 2</title></circle>
+<text x="1146.00" y="439.00" fill="#bb4a1e" font-size="17" text-anchor="end" font-weight="700">最大绝对差 15   ·   帧 230（首个）</text>
+<circle cx="712.28" cy="470.50" r="8" fill="none" stroke="#bb4a1e" stroke-width="2"/>
+<rect x="122.00" y="672" width="384.96" height="128" fill="#f1f6fa"/>
+<rect x="506.96" y="672" width="256.64" height="128" fill="#e6f6f0"/>
+<rect x="763.60" y="672" width="256.64" height="128" fill="#f1f6fa"/>
+<rect x="1020.25" y="672" width="125.75" height="128" fill="#e6f6f0"/>
+<line x1="122.00" y1="672.00" x2="122.00" y2="800.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="250.32" y1="672.00" x2="250.32" y2="800.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="378.64" y1="672.00" x2="378.64" y2="800.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="506.96" y1="672.00" x2="506.96" y2="800.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="635.28" y1="672.00" x2="635.28" y2="800.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="763.60" y1="672.00" x2="763.60" y2="800.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="891.92" y1="672.00" x2="891.92" y2="800.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="1020.25" y1="672.00" x2="1020.25" y2="800.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="1146.00" y1="672.00" x2="1146.00" y2="800.00" stroke="#d9e5eb" stroke-width="1"/>
+<line x1="122.00" y1="800.00" x2="1146.00" y2="800.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="805.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">3.6</text>
+<line x1="122.00" y1="768.00" x2="1146.00" y2="768.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="773.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">3.9</text>
+<line x1="122.00" y1="736.00" x2="1146.00" y2="736.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="741.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">4.2</text>
+<line x1="122.00" y1="704.00" x2="1146.00" y2="704.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="709.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">4.5</text>
+<line x1="122.00" y1="672.00" x2="1146.00" y2="672.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="106.00" y="677.00" fill="#486479" font-size="15" text-anchor="end" font-weight="400">4.8</text>
+<polyline fill="none" stroke="#714d98" stroke-linejoin="round" stroke-width="2.5" points="122.00,682.67 147.66,682.67 173.33,682.67 198.99,682.67 224.66,682.67 250.32,682.67 275.98,682.67 301.65,682.67 327.31,682.67 352.98,682.67 378.64,682.67 404.31,682.67 429.97,682.67 455.63,682.67 481.30,682.67 506.96,682.67 532.63,757.33 558.29,714.67 583.95,746.67 609.62,789.33 635.28,714.67 660.95,736.00 686.61,746.67 712.28,746.67 737.94,704.00 763.60,725.33 789.27,682.67 814.93,682.67 840.60,693.33 866.26,682.67 891.92,682.67 917.59,682.67 943.25,682.67 968.92,672.00 994.58,672.00 1020.25,672.00 1045.91,672.00 1071.57,672.00 1097.24,672.00 1122.90,672.00 1146.00,672.00"/>
+<circle data-frame="0" cx="122.00" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 0 · 0.023 s · PREPARE_EXACT_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="10" cx="147.66" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 10 · 0.249 s · PREPARE_EXACT_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="20" cx="173.33" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 20 · 0.474 s · PREPARE_EXACT_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="30" cx="198.99" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 30 · 0.702 s · PREPARE_EXACT_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="40" cx="224.66" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 40 · 0.926 s · PREPARE_EXACT_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="50" cx="250.32" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 50 · 1.152 s · PREPARE_EXACT_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="60" cx="275.98" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 60 · 1.377 s · PREPARE_EXACT_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="70" cx="301.65" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 70 · 1.603 s · PREPARE_EXACT_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="80" cx="327.31" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 80 · 1.830 s · PREPARE_EXACT_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="90" cx="352.98" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 90 · 2.055 s · PREPARE_EXACT_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="100" cx="378.64" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 100 · 2.280 s · PREPARE_EXACT_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="110" cx="404.31" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 110 · 2.504 s · PREPARE_EXACT_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="120" cx="429.97" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 120 · 2.729 s · PREPARE_EXACT_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="130" cx="455.63" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 130 · 2.954 s · PREPARE_EXACT_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="140" cx="481.30" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 140 · 3.178 s · PREPARE_EXACT_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="150" cx="506.96" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 150 · 3.410 s · EXACT_SENT_TARGET_PREFIX · minimum_voltage 4.7</title></circle>
+<circle data-frame="160" cx="532.63" cy="757.33" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 160 · 3.633 s · EXACT_SENT_TARGET_PREFIX · minimum_voltage 4.0</title></circle>
+<circle data-frame="170" cx="558.29" cy="714.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 170 · 3.854 s · EXACT_SENT_TARGET_PREFIX · minimum_voltage 4.4</title></circle>
+<circle data-frame="180" cx="583.95" cy="746.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 180 · 4.077 s · EXACT_SENT_TARGET_PREFIX · minimum_voltage 4.1</title></circle>
+<circle data-frame="190" cx="609.62" cy="789.33" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 190 · 4.300 s · EXACT_SENT_TARGET_PREFIX · minimum_voltage 3.7</title></circle>
+<circle data-frame="200" cx="635.28" cy="714.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 200 · 4.522 s · EXACT_SENT_TARGET_PREFIX · minimum_voltage 4.4</title></circle>
+<circle data-frame="210" cx="660.95" cy="736.00" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 210 · 4.742 s · EXACT_SENT_TARGET_PREFIX · minimum_voltage 4.2</title></circle>
+<circle data-frame="220" cx="686.61" cy="746.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 220 · 4.964 s · EXACT_SENT_TARGET_PREFIX · minimum_voltage 4.1</title></circle>
+<circle data-frame="230" cx="712.28" cy="746.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 230 · 5.186 s · EXACT_SENT_TARGET_PREFIX · minimum_voltage 4.1</title></circle>
+<circle data-frame="240" cx="737.94" cy="704.00" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 240 · 5.409 s · EXACT_SENT_TARGET_PREFIX · minimum_voltage 4.5</title></circle>
+<circle data-frame="250" cx="763.60" cy="725.33" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 250 · 5.630 s · GENERATED_SMOOTH_R3 · minimum_voltage 4.3</title></circle>
+<circle data-frame="260" cx="789.27" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 260 · 5.845 s · GENERATED_SMOOTH_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="270" cx="814.93" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 270 · 6.059 s · GENERATED_SMOOTH_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="280" cx="840.60" cy="693.33" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 280 · 6.275 s · GENERATED_SMOOTH_R3 · minimum_voltage 4.6</title></circle>
+<circle data-frame="290" cx="866.26" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 290 · 6.492 s · GENERATED_SMOOTH_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="300" cx="891.92" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 300 · 6.705 s · GENERATED_SMOOTH_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="310" cx="917.59" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 310 · 6.920 s · GENERATED_SMOOTH_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="320" cx="943.25" cy="682.67" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 320 · 7.135 s · GENERATED_SMOOTH_R3 · minimum_voltage 4.7</title></circle>
+<circle data-frame="330" cx="968.92" cy="672.00" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 330 · 7.349 s · GENERATED_SMOOTH_R3 · minimum_voltage 4.8</title></circle>
+<circle data-frame="340" cx="994.58" cy="672.00" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 340 · 7.563 s · GENERATED_SMOOTH_R3 · minimum_voltage 4.8</title></circle>
+<circle data-frame="350" cx="1020.25" cy="672.00" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 350 · 7.778 s · FINAL_R3_HOLD · minimum_voltage 4.8</title></circle>
+<circle data-frame="360" cx="1045.91" cy="672.00" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 360 · 7.993 s · FINAL_R3_HOLD · minimum_voltage 4.8</title></circle>
+<circle data-frame="370" cx="1071.57" cy="672.00" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 370 · 8.208 s · FINAL_R3_HOLD · minimum_voltage 4.8</title></circle>
+<circle data-frame="380" cx="1097.24" cy="672.00" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 380 · 8.421 s · FINAL_R3_HOLD · minimum_voltage 4.8</title></circle>
+<circle data-frame="390" cx="1122.90" cy="672.00" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 390 · 8.636 s · FINAL_R3_HOLD · minimum_voltage 4.8</title></circle>
+<circle data-frame="399" cx="1146.00" cy="672.00" r="3.6" fill="#714d98" stroke="white" stroke-width="1"><title>帧 399 · 8.829 s · FINAL_R3_HOLD · minimum_voltage 4.8</title></circle>
+<text x="1146.00" y="649.00" fill="#714d98" font-size="17" text-anchor="end" font-weight="700">最低字段值 3.7   ·   帧 190（首个）</text>
+<circle cx="609.62" cy="789.33" r="8" fill="none" stroke="#714d98" stroke-width="2"/>
+<text x="122.00" y="829.00" fill="#486479" font-size="16" text-anchor="middle" font-weight="400">0</text>
+<text x="250.32" y="829.00" fill="#486479" font-size="16" text-anchor="middle" font-weight="400">50</text>
+<text x="378.64" y="829.00" fill="#486479" font-size="16" text-anchor="middle" font-weight="400">100</text>
+<text x="506.96" y="829.00" fill="#486479" font-size="16" text-anchor="middle" font-weight="400">150</text>
+<text x="635.28" y="829.00" fill="#486479" font-size="16" text-anchor="middle" font-weight="400">200</text>
+<text x="763.60" y="829.00" fill="#486479" font-size="16" text-anchor="middle" font-weight="400">250</text>
+<text x="891.92" y="829.00" fill="#486479" font-size="16" text-anchor="middle" font-weight="400">300</text>
+<text x="1020.25" y="829.00" fill="#486479" font-size="16" text-anchor="middle" font-weight="400">350</text>
+<text x="1146.00" y="829.00" fill="#486479" font-size="16" text-anchor="middle" font-weight="400">399</text>
+<text x="46.00" y="829.00" fill="#143553" font-size="16" text-anchor="start" font-weight="400">帧号</text>
+<line x1="46.00" y1="851.00" x2="1146.00" y2="851.00" stroke="#d9e5eb" stroke-width="1"/>
+<text x="46.00" y="883.00" fill="#486479" font-size="17" text-anchor="start" font-weight="400">横轴为原始帧号，连线仅帮助读图。悬停圆点可查样本。未采样帧的读数未知，两个极值不足以判定供电故障。</text>
+</svg>
