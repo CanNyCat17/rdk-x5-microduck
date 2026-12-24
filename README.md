@@ -2,7 +2,7 @@
 
 **共同开发者　[CanNyCat](https://github.com/CanNyCat17) × [WilliTourt](https://github.com/WilliTourt)**　·　AI 辅助开发　**OpenAI&nbsp;Codex**
 
-从 3D 打印、装配接线到机载控制与仿真，动手复刻一台 RDK X5 双足机器鸭。
+**本阶段要做一块适配完整 RDK X5 的 Microduck 扩展板。** 把供电、舵机通信和三路配电集成到一块 HAT 上，让开发者少接线、更快完成首次动作。
 
 **15 轴集成** · **[24 章手册](docs/FULL_SOLUTION.md)** · **[软硬件开源](#本版资料)**
 
@@ -37,7 +37,7 @@
 - **核对硬件差异**　对照[双电池配置](docs/PROTOTYPE_CONFIGURATION.md)与[单电源样机](docs/CURRENT_PROTOTYPE.md)。后者已验证 2S 航模电池与 5V UBEC 供电方案，行走结果分开记录。
 - **反馈复刻问题**　在 [Issues](https://github.com/CanNyCat17/rdk-x5-microduck/issues/new/choose) 或[地瓜社区原帖](https://forum.d-robotics.cc/t/topic/35728/1)附上版本、供电、失败步骤和脱敏日志。
 
-**2026-12-25｜[Hub 和新线束已完成实机验证](progress/2026-12-25/README.md)。** 正与 WilliTourt 讨论 [X5 专用 HAT](docs/X5_HAT.md)，计划把稳压、总线转换和三支路配电集成到一块板上。首版沿用完整 X5，无需独立 MCU。
+**2026-12-25｜[Hub 和新线束已完成实机验证](progress/2026-12-25/README.md)。** 正与 WilliTourt 讨论 [X5 专用 HAT 方案](docs/X5_HAT.md)，尚未打样。先验证 FT 版，再试装已有的陆吾 XGO-Duck。见[两条复刻路径与兼容性核对](docs/X5_REPLICATION.md)。
 
 ## 版本与实机证据
 
@@ -65,7 +65,7 @@
 | 先看方案与成果 | [完整案例](docs/FULL_SOLUTION.md) / [当前单电源样机](docs/CURRENT_PROTOTYPE.md) / [双电池成功配置卡](docs/PROTOTYPE_CONFIGURATION.md) | 看懂系统架构、实际装载、成果与后续路线 |
 | 没有硬件，先体验 | [软件DEMO](DEPLOYMENT.md) / [MuJoCo仿真](SIMULATION.md) | 控制台流程体验、FT模型与小幅关节仿真 |
 | 从零购买、打印、复刻 | [采购清单](docs/PROCUREMENT.md) → [装配检查表](docs/BUILD_CHECKLIST.md) → [首次运行](docs/FIRST_RUN.md) | 从零件到自己的START与首次动作 |
-| 已有FT鸭子，接入X5 | [硬件与接线](HARDWARE.md) → [部署](DEPLOYMENT.md) | 确认设备差异后接入公开D运行包 |
+| 已有 FT 鸭子，接入 X5 分立方案 | [硬件与接线](HARDWARE.md) → [部署](DEPLOYMENT.md) | 确认设备差异后接入公开D运行包 |
 | 改结构、软件或策略 | [参与开发](CONTRIBUTING.md) / [后续安排](ROADMAP.md) | 有输入输出与验收目标的研究入口 |
 
 ## 完整框架
@@ -116,7 +116,7 @@ python app.py --demo --port 9194
 
 ## 社区与来源
 
-在团队支持下，**CanNyCat（GitHub：CanNyCat17）主导项目推进与实机集成**。RDK X5 Duck是主线，陆吾XGO-Duck作为平台对照；[南瓜鸭外观互动副线](projects/pumpkin-duck/README.md)已于2026-10-30结项，未完成拓展仅保留设计。欢迎通过[地瓜社区](https://forum.d-robotics.cc/t/topic/35728/1)交流，或通过[Issues](https://github.com/CanNyCat17/rdk-x5-microduck/issues/new/choose)提交复刻记录和改进。
+在团队支持下，**CanNyCat（GitHub：CanNyCat17）主导项目推进与实机集成**。RDK X5 Duck是主线，陆吾 XGO-Duck 原机作为对照，改装适配待验证；[南瓜鸭外观互动副线](projects/pumpkin-duck/README.md)已于2026-10-30结项，未完成拓展仅保留设计。欢迎通过[地瓜社区](https://forum.d-robotics.cc/t/topic/35728/1)交流，或通过[Issues](https://github.com/CanNyCat17/rdk-x5-microduck/issues/new/choose)提交复刻记录和改进。
 
 项目基于[Pollen Robotics Microduck](https://github.com/pollen-robotics/microduck)、[Microduck RL](https://github.com/pollen-robotics/microduck_rl)、[机械行者Robo / fanhao375 FT CAD](https://github.com/fanhao375/microduck-replica-cad)等开源成果。新增软件Apache-2.0；机械与相应媒体按CC BY-NC-SA4.0等分类许可使用，详见[NOTICE](NOTICE.md)。
 

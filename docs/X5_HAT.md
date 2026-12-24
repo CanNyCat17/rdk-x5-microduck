@@ -2,7 +2,9 @@
 
 2026-12-25 · 方案讨论中。CanNyCat 与 [WilliTourt](https://github.com/WilliTourt) 已初步约定共建。原理图、PCB、样板和带载结果均待交付。
 
-## 为什么保留完整 X5
+## 让已有 X5 的开发者更快完成第一次动作
+
+首版优先解决装配和接线。开发者备好 FT 版 Microduck 结构、15 个 HD1910M、匹配电源和完整 X5，按清单装上 HAT、支架与配线，再部署和标定。另为已有陆吾 XGO-Duck 的开发者评估保留鸭身、舵机和原编号的迁移方案。详见[两条复刻路径与版本验收](X5_REPLICATION.md)。
 
 [现有样机](CURRENT_PROTOTYPE.md)已能用 X5 控制 15 轴、读取 JY901S。2S 电池加外置 5V UBEC 已验证供电，[成品 Hub 和新线束](NEXT_HARDWARE_BOM.md)也已到货并完成实机验证。单独固定微雪、Hub、稳压模块和传感器仍需多处接线，复刻时要逐一排查电源、针序和走线。
 
@@ -44,4 +46,6 @@
 
 保留现有[源码](../software/)和[部署教程](../DEPLOYMENT.md)。新板带载通过后，分批发布原理图与 PCB 源文件、BOM 与采购清单、安装结构文件、适配源码与部署说明、测试记录与排障手册，最后串成整机复刻教程。逐项标注版本、来源和许可。
 
-计划由 WilliTourt 在 B 站记录设计、制板与制作过程，CanNyCat 在抖音展示布线对比和实机运行，在小红书整理装配与复刻笔记。欢迎用 [Issue](https://github.com/CanNyCat17/rdk-x5-microduck/issues/new/choose) 提交版本、现场现象和复现步骤，或通过 PR 贡献修订。按实际复刻人数、有效反馈、案例和合入贡献跟进改进。
+首版带载验证通过并备好快装资料后，计划用三个个人账号同步分享已验证的组合。WilliTourt 在 B 站讲解 PCB 设计和测试，CanNyCat 用抖音 SillyFox 演示装板前后与首次动作，用小红书 CanNyCat 发布配件清单、接线图和排障笔记。陆吾改装单独验收，稳定步态单独跟进。
+
+欢迎用 [Issue](https://github.com/CanNyCat17/rdk-x5-microduck/issues/new/choose) 提交版本、现场现象和复现步骤，或通过 PR 贡献修订。按实际复刻人数、有效反馈、案例和合入贡献跟进改进。
