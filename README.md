@@ -1,17 +1,38 @@
 # RDK X5 Duck｜从零搭建一台机载机器鸭
 
-**已收录于第三方社区 [Faceduck 硬件目录 · RDK X5 Duck ↗](https://thefaceduck.com/projects/rdk-x5-duck)**　·　15 轴　·　[24 章复刻手册](docs/FULL_SOLUTION.md)
+**CanNyCat × OpenAI&nbsp;Codex**
 
-基于 [Pollen Robotics Microduck](https://github.com/pollen-robotics/microduck) 原型与 [fanhao375 飞特版结构](https://github.com/fanhao375/microduck-replica-cad)，由 CanNyCat 在团队支持下主导 RDK X5 整机集成与调试。
+从 3D 打印、装配接线到机载控制与仿真，动手复刻一台 RDK X5 双足机器鸭。
+
+**15 轴集成** · **[24 章手册](docs/FULL_SOLUTION.md)** · **[软硬件开源](#本版资料)**
+
+**组织 Fork** [D-Robotics](https://github.com/D-Robotics/rdk-x5-microduck) · [DevSucceed](https://github.com/DevSucceed/rdk-x5-microduck)<br>
+**社区收录** [Faceduck](https://thefaceduck.com/projects/rdk-x5-duck) · [Awesome&nbsp;Microduck](https://github.com/joeynyc/awesome-microduck#replicas-and-builds)
+
+![RDK X5 Duck最新封面：航模电池方案验证成功](docs/images/duck-hero-20261106.png)
+
+**[实拍](progress/2026-10-23/README.md) · [手册](docs/FULL_SOLUTION.md) · [源码](software/) · [仿真](SIMULATION.md) · [地瓜社区](https://forum.d-robotics.cc/t/topic/35728/1)**
+
+<details>
+<summary><strong>项目分工与开源致谢</strong></summary>
+
+**项目分工**
+
+- **CanNyCat** 主导方案选型、整机装配与 Linux/Python 控制程序开发，负责 RDK X5 适配、15 轴舵机与 IMU 联调、实机测试及开源维护。
+- **OpenAI&nbsp;Codex** 协助编写控制代码和测试用例，分析调试日志、排查问题、核对测试结果并整理复刻手册。
+
+**开源致谢**
+
+- [Pollen Robotics](https://github.com/pollen-robotics/microduck) 提供 Microduck 原型及[仿真与训练工具](https://github.com/pollen-robotics/microduck_rl)。
+- 感谢机械行者 Robo 与 [fanhao375](https://github.com/fanhao375/microduck-replica-cad) 分享飞特版机械结构、可编辑 CAD 和装配资料。
+- 感谢 D-Robotics（地瓜机器人）团队提供 RDK 平台资源与技术支持。
+
+</details>
 
 - **看实拍**　[双电池全机载短距离前进](progress/2026-10-23/README.md)采用历史目标片段与分段颈部控制。稳定行走与实机 RL 闭环仍待验证。
 - **无硬件体验**　[预览控制流程](DEPLOYMENT.md#4-无硬件验证与页面预览) · [用 Python 分析真实日志](tools/telemetry/README.md) · [查看目标与回读曲线](tools/telemetry/examples/telemetry.svg)
 - **核对硬件差异**　对照[双电池配置](docs/PROTOTYPE_CONFIGURATION.md)与[单电源样机](docs/CURRENT_PROTOTYPE.md)。后者已验证 2S 航模电池与 5V UBEC 供电方案，行走结果分开记录。
 - **反馈复刻问题**　在 [Issues](https://github.com/CanNyCat17/rdk-x5-microduck/issues/new/choose) 或[地瓜社区原帖](https://forum.d-robotics.cc/t/topic/35728/1)附上版本、供电、失败步骤和脱敏日志。
-
-![RDK X5 Duck最新封面：航模电池方案验证成功](docs/images/duck-hero-20261106.png)
-
-**一套围绕RDK X5开发板展开的开源机器人案例：硬件采购、3D打印、装配接线、软件部署、仿真环境和实机调试，按复刻顺序完整公开。**
 
 **当前进度｜2026-11-06：上一版2S航模电池＋5V UBEC供电方案验证成功。** 行走稳定性仍在调试，现等待新采购的Hub分线板和线束到货。本次更新样机照片、下一版硬件BOM和进度计划，暂不更新行走视频。
 
