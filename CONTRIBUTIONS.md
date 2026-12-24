@@ -5,7 +5,9 @@
 ## 共同开发者
 
 - **[CanNyCat](https://github.com/CanNyCat17)** 主导项目推进与整机集成，主要负责 RDK X5 机载控制软件开发、实机联调和开源维护。
-- **[WilliTourt](https://github.com/WilliTourt)** 主要负责 RDK X5 Duck 的硬件设计和 MCU 固件开发。
+- **[WilliTourt](https://github.com/WilliTourt)** 已参与专用扩展板方向讨论，拟主导硬件方案、原理图、PCB 布局布线、打样与硬件调试，按需参与固件开发。
+
+[HAT 阶段](docs/X5_HAT.md)由 CanNyCat 定义接口并协同设计，负责板级联调、整机测试、文档与推广。双方共同验证与维护，交付进度按版本记录。
 
 ## 原型阶段的贡献
 

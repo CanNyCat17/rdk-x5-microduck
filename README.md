@@ -9,7 +9,7 @@
 **组织 Fork** [D-Robotics](https://github.com/D-Robotics/rdk-x5-microduck) · [DevSucceed](https://github.com/DevSucceed/rdk-x5-microduck)<br>
 **社区收录** [Faceduck](https://thefaceduck.com/projects/rdk-x5-duck) · [Awesome&nbsp;Microduck](https://github.com/joeynyc/awesome-microduck#replicas-and-builds)
 
-![RDK X5 Duck最新封面：航模电池方案验证成功](docs/images/duck-hero-20261106.png)
+![RDK X5 Duck 11 月 6 日封面：航模电池方案验证成功](docs/images/duck-hero-20261106.png)
 
 **[实拍](progress/2026-10-23/README.md) · [手册](docs/FULL_SOLUTION.md) · [源码](software/) · [仿真](SIMULATION.md) · [地瓜社区](https://forum.d-robotics.cc/t/topic/35728/1)**
 
@@ -19,7 +19,7 @@
 **项目分工**
 
 - **CanNyCat** 主导方案选型、整机装配与 Linux/Python 控制程序开发，负责 RDK X5 适配、15 轴舵机与 IMU 联调、实机测试及开源维护。
-- **WilliTourt** 主要负责 RDK X5 Duck 的硬件设计和 MCU 固件开发。
+- **WilliTourt** 拟主导 X5 HAT 硬件设计、打样与调试，按需参与固件开发。双方共同验证和维护。
 - **OpenAI&nbsp;Codex** 协助编写控制代码和测试用例，分析调试日志、排查问题、核对测试结果并整理复刻手册。
 
 查看[贡献者名单与致谢](CONTRIBUTIONS.md)。
@@ -37,15 +37,13 @@
 - **核对硬件差异**　对照[双电池配置](docs/PROTOTYPE_CONFIGURATION.md)与[单电源样机](docs/CURRENT_PROTOTYPE.md)。后者已验证 2S 航模电池与 5V UBEC 供电方案，行走结果分开记录。
 - **反馈复刻问题**　在 [Issues](https://github.com/CanNyCat17/rdk-x5-microduck/issues/new/choose) 或[地瓜社区原帖](https://forum.d-robotics.cc/t/topic/35728/1)附上版本、供电、失败步骤和脱敏日志。
 
-**当前进度｜2026-11-06：上一版2S航模电池＋5V UBEC供电方案验证成功。** 行走稳定性仍在调试，现等待新采购的Hub分线板和线束到货。本次更新样机照片、下一版硬件BOM和进度计划，暂不更新行走视频。
-
-**[最新进度与实拍](progress/2026-11-06/README.md) · [下一版硬件BOM](docs/NEXT_HARDWARE_BOM.md) · [当前样机](docs/CURRENT_PROTOTYPE.md) · [24章复刻手册](docs/FULL_SOLUTION.md) · [项目计划](ROADMAP.md)**
+**2026-12-25｜[Hub 和新线束已完成实机验证](progress/2026-12-25/README.md)。** 正与 WilliTourt 讨论 [X5 专用 HAT](docs/X5_HAT.md)，计划把稳压、总线转换和三支路配电集成到一块板上。首版沿用完整 X5，无需独立 MCU。
 
 ## 版本与实机证据
 
 | 版本 | 已有结果 | 下一步 |
 |---|---|---|
-| **当前单电源布局** | X5、电池、微雪全部机载；2S航模电池＋5V UBEC方案验证成功 | 等待Hub和线束到货，继续行走稳定性验证 |
+| **当前单电源布局** | X5、电池、微雪全部机载；2S 航模电池 + 5V UBEC 供电已验证 | 以[已验证的 Hub 与线束](docs/NEXT_HARDWARE_BOM.md)为对照，测带载表现与步态重复性 |
 | **10月23日双电池样机** | 已实现机载短距离前进，保留完整录像和成功参数 | 作为单电源与后续步态的历史对照 |
 | **长距离与RL闭环** | 仿真、适配与离线准备持续推进 | 仍需当前装载下的实机验证 |
 
@@ -100,7 +98,7 @@ python app.py --demo --port 9194
 | 结构 | [FT本体选定件与R8A改件](mechanical/README.md)、STEP/FCStd/STL、PLA与TPU可编辑打印工程、[详细装配](ASSEMBLY.md) |
 | 软件 | [D公开运行包](software/README.md)、相对轨迹、分段颈部控制、独立IMU只读检查、[逐机部署](DEPLOYMENT.md) |
 | 仿真 | [MuJoCo环境](SIMULATION.md)、FT教学模型、CPU小幅关节实验、模型来源与研究边界 |
-| 实机证据 | [当前单电源样机正背面](docs/CURRENT_PROTOTYPE.md)、[11月6日进度与下一版BOM](progress/2026-11-06/README.md)；[10月23日双电池短距离视频与参数](progress/2026-10-23/README.md) |
+| 实机证据 | [当前单电源样机正背面](docs/CURRENT_PROTOTYPE.md)、[11月6日供电记录与原始照片](progress/2026-11-06/README.md)；[10月23日双电池短距离视频与参数](progress/2026-10-23/README.md) |
 | 复刻与共建 | [首次运行](docs/FIRST_RUN.md)、[检查表](docs/BUILD_CHECKLIST.md)、Issue模板、自动化测试、[贡献指南](CONTRIBUTING.md) |
 
 ## 当前验证状态
@@ -111,7 +109,7 @@ python app.py --demo --port 9194
 | 公开D运行包 | 离线检查，1/2/3/5轮与原运行器的位置包等价；本次文档升级未代跑实机 |
 | 连续2/3/5轮 | 执行完整单轮后再下一轮，软件验证完成，多轮实机效果待验证 |
 | FT教学仿真 | 模型加载与小幅关节实验；不作为成功D或RL走稳证明 |
-| 单电源机载样机 | 上一版2S航模电池＋5V UBEC供电方案验证成功；行走稳定性待验证 |
+| 单电源机载样机 | 2S 航模电池 + 5V UBEC 供电、Hub 与线束分别验证完成，行走稳定性待验证 |
 | 结构、线束、长距离与RL闭环 | 已有单电源实装照片；继续新电源固定、活动净空与线束优化，再按[路线与验收目标](ROADMAP.md)推进行走 |
 
 成功单轮参数保持：启动0°、走动请求−30°、保持0秒、过渡0.2秒、提前收颈1.1秒、自动前/后反馈0。请求角度不等于实物实际角度，新机不能直接复用原型的绝对START。
