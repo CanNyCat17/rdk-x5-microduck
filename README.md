@@ -1,6 +1,6 @@
 # RDK X5 Duck｜从零搭建一台机载机器鸭
 
-**CanNyCat × OpenAI&nbsp;Codex**
+**共同开发者　[CanNyCat](https://github.com/CanNyCat17) × [WilliTourt](https://github.com/WilliTourt)**　·　AI 辅助开发　**OpenAI&nbsp;Codex**
 
 从 3D 打印、装配接线到机载控制与仿真，动手复刻一台 RDK X5 双足机器鸭。
 
@@ -19,7 +19,10 @@
 **项目分工**
 
 - **CanNyCat** 主导方案选型、整机装配与 Linux/Python 控制程序开发，负责 RDK X5 适配、15 轴舵机与 IMU 联调、实机测试及开源维护。
+- **WilliTourt** 主要负责 RDK X5 Duck 的硬件设计和 MCU 固件开发。
 - **OpenAI&nbsp;Codex** 协助编写控制代码和测试用例，分析调试日志、排查问题、核对测试结果并整理复刻手册。
+
+查看[贡献者名单与致谢](CONTRIBUTIONS.md)。
 
 **开源致谢**
 
