@@ -2,7 +2,7 @@
 
 **共同开发者　[CanNyCat](https://github.com/CanNyCat17) × [WilliTourt](https://github.com/WilliTourt)**　·　AI 辅助开发　**OpenAI&nbsp;Codex**
 
-**本阶段要做一块适配完整 RDK X5 的 Microduck 扩展板。** 把供电、舵机通信和三路配电集成到一块 HAT 上，让开发者少接线、更快完成首次动作。
+**现在可以按 [FT 分立方案](docs/FIRST_RUN.md)搭建和调试。** 下一步把供电、舵机通信和三路配电集成到一块 HAT 上，让第一次使用 RDK 的开发者也能按教程独立完成首次动作。
 
 **15 轴集成** · **[24 章手册](docs/FULL_SOLUTION.md)** · **[软硬件开源](#本版资料)**
 
@@ -37,7 +37,7 @@
 - **核对硬件差异**　对照[双电池配置](docs/PROTOTYPE_CONFIGURATION.md)与[单电源样机](docs/CURRENT_PROTOTYPE.md)。后者已验证 2S 航模电池与 5V UBEC 供电方案，行走结果分开记录。
 - **反馈复刻问题**　在 [Issues](https://github.com/CanNyCat17/rdk-x5-microduck/issues/new/choose) 或[地瓜社区原帖](https://forum.d-robotics.cc/t/topic/35728/1)附上版本、供电、失败步骤和脱敏日志。
 
-**2026-12-25｜[Hub 和新线束已完成实机验证](progress/2026-12-25/README.md)。** 正与 WilliTourt 讨论 [X5 专用 HAT 方案](docs/X5_HAT.md)，尚未打样。先验证 FT 版，再试装已有的陆吾 XGO-Duck。见[两条复刻路径与兼容性核对](docs/X5_REPLICATION.md)。
+**2026-12-25｜[Hub 和新线束已完成实机验证](progress/2026-12-25/README.md)。** 已整理 [X5 HAT 接口评审稿 v0.2](docs/X5_HAT.md)，尚未打样。首板先验证 FT 版，再评估陆吾整机改装。
 
 ## 版本与实机证据
 
@@ -66,6 +66,7 @@
 | 没有硬件，先体验 | [软件DEMO](DEPLOYMENT.md) / [MuJoCo仿真](SIMULATION.md) | 控制台流程体验、FT模型与小幅关节仿真 |
 | 从零购买、打印、复刻 | [采购清单](docs/PROCUREMENT.md) → [装配检查表](docs/BUILD_CHECKLIST.md) → [首次运行](docs/FIRST_RUN.md) | 从零件到自己的START与首次动作 |
 | 已有 FT 鸭子，接入 X5 分立方案 | [硬件与接线](HARDWARE.md) → [部署](DEPLOYMENT.md) | 确认设备差异后接入公开D运行包 |
+| 已有陆吾 XGO-Duck | [换板条件和关节编号对照](docs/X5_REPLICATION.md) | 先核对版本，保留原编号。尚未通过换板验证，请勿直接运行 FT 控制程序 |
 | 改结构、软件或策略 | [参与开发](CONTRIBUTING.md) / [后续安排](ROADMAP.md) | 有输入输出与验收目标的研究入口 |
 
 ## 完整框架

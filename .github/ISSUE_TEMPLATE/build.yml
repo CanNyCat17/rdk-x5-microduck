@@ -11,6 +11,24 @@ body:
     id: version
     attributes: {label: '发布版本或提交号', placeholder: '例如 v2026.10.27.1，也请注明参考的手册章节'}
     validations: {required: true}
+  - type: dropdown
+    id: build_path
+    attributes:
+      label: 复刻方式（选填）
+      options:
+        - FT 分立方案（微雪两路）
+        - FT 分立方案（成品 Hub 三路）
+        - 陆吾 XGO-Duck 适配评估
+        - 仅软件或仿真
+        - 其他
+  - type: dropdown
+    id: first_rdk
+    attributes:
+      label: 这是你第一次使用 RDK 吗？（选填）
+      options:
+        - 是
+        - 否
+        - 尚未使用
   - type: textarea
     id: environment
     attributes: {label: '板型、镜像与环境', description: 'RDK 型号和板卡修订、系统镜像及版本、架构、Python 和相关依赖版本。'}
@@ -25,6 +43,11 @@ body:
     id: result
     attributes: {label: '实际效果', description: '注明离线演示、仿真或既有实机记录，以及成功次数与尝试次数。涉及实机时区分悬空或落地、单轮或多轮、是否需接住。'}
     validations: {required: true}
+  - type: textarea
+    id: build_steps
+    attributes:
+      label: 复刻过程（选填）
+      description: 从配件齐备到首次受控动作用了多久？是否独立完成？未完成时写下停止的步骤即可。可附已公开的社区案例链接。
   - type: textarea
     id: lessons
     attributes: {label: '遇到的问题与改进', description: '如有失败，请写明步骤、预期与实际差异、首次异常附近的脱敏日志和排查结果。哪些步骤或零件可以改进？'}

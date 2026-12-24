@@ -10,4 +10,6 @@ RDK X5 机载控制、15 轴飞特舵机联调和 IMU 读取已完成。现有�
 
 本轮以降低复刻门槛为目标。已比对陆吾 XGO-Duck 的舵机型号、编号、扩展板及供电资料，整理[FT 装配和陆吾迁移两条路径](../../docs/X5_REPLICATION.md)。下一步测量安装空间，核实实物线序并评估保留原 ID 的软件适配。尚未完成换板验证。
 
+已整理 [HAT 接口评审稿 v0.2](../../docs/X5_HAT.md)和[两套关节编号对照](../../docs/X5_REPLICATION.md)。当前完成的是资料核对，陆吾软件映射和实机验证仍待开展。欢迎用[复刻记录](https://github.com/CanNyCat17/rdk-x5-microduck/issues/new?template=build.yml)反馈装配时间、首次动作或遇到的问题。
+
 [当前样机与原照片](../../docs/CURRENT_PROTOTYPE.md) · [路线图](../../ROADMAP.md)

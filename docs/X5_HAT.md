@@ -23,6 +23,20 @@
 
 **40Pin 对插与供电分开评审。** 先按[官方接口 FAQ](https://developer.d-robotics.cc/rdk_x_doc/FAQ/interface)和实际 X5 型号、PCB 版本、原理图核实输入条件与连接器能力。未确认时保留独立合规电源入口，禁止将 2S 原电压接入 X5 的 5V 端。电气参数和验收限值以器件规格、设计评审及实测为准。
 
+## v0.2 接口评审稿
+
+以下为设计候选，尚未冻结。J9 采用 X5 物理针号。方向以 X5 为准，外接端口名不代表插头针序。现有分立样机继续按[已验证线束](NEXT_HARDWARE_BOM.md)接线。
+
+| 接口 | 候选方案 | 打样前要确认 |
+|---|---|---|
+| J9 电源 | 2、4 脚的 5 V 供电通路默认断开 | 核对具体 X5 版本、供电路径及防反灌设计。独立电源与排针供电互斥 |
+| 舵机总线 | J9 8 / 10，UART1 TX / RX，接半双工收发器 | 验证 1 Mbps 换向、回显抑制、回包电平和掉电隔离 |
+| J_L / J_R / J_H | 左腿、右腿、头颈及嘴共用一条信号总线，分别配电 | 断电核对两端线序，分别验证连接器、支路压降和温升。机型不同，编号按[关节对照](X5_REPLICATION.md)区分 |
+| IMU | 保留 USB-TTL 作为对照。备选 J9 3 / 5，UART3 TX / RX | 先确认 I²C5 复用状态。若改用板载 IMU，另验驱动、安装方向和采样时序 |
+| 扩展 | J9 27 / 28 预留 I²C0，11 / 13 预留 UART7，29 / 31 为 GPIO 候选 | 按目标镜像检查引脚复用和设备树，不默认启用 |
+
+参考 [X5 40Pin 定义](https://developer.d-robotics.cc/rdk_x_doc/Basic_Application/01_40pin_user_sample/40pin_define?p=RDK+X5&v=3.5.0) · [UART](https://developer.d-robotics.cc/rdk_x_doc/Basic_Application/01_40pin_user_sample/uart) · [I²C](https://developer.d-robotics.cc/rdk_x_doc/Basic_Application/01_40pin_user_sample/i2c)
+
 ## 与现有软件对齐
 
 - [运行器](../software/runtime.py)当前配置为舵机 1 Mbps、JY901S 115200 baud。先复用串口协议，逐支路再全机做只读检查，核对 ID、模式、偏移量。现有 D 动作读取 15 轴，[位置指令](../software/contract.py)保持嘴部 15 号不动。
@@ -48,4 +62,4 @@
 
 首版带载验证通过并备好快装资料后，计划用三个个人账号同步分享已验证的组合。WilliTourt 在 B 站讲解 PCB 设计和测试，CanNyCat 用抖音 SillyFox 演示装板前后与首次动作，用小红书 CanNyCat 发布配件清单、接线图和排障笔记。陆吾改装单独验收，稳定步态单独跟进。
 
-欢迎用 [Issue](https://github.com/CanNyCat17/rdk-x5-microduck/issues/new/choose) 提交版本、现场现象和复现步骤，或通过 PR 贡献修订。按实际复刻人数、有效反馈、案例和合入贡献跟进改进。
+高校团队、机器人爱好者和硬件开发者都可以提交[复刻记录](https://github.com/CanNyCat17/rdk-x5-microduck/issues/new?template=build.yml)，也可以在[地瓜开发者社区](https://forum.d-robotics.cc/t/topic/35728/1)分享装配过程。遇到问题时，记录卡在哪一步、如何解决。经复测的改动可通过 PR 补到对应版本的教程里。
