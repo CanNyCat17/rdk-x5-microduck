@@ -2,7 +2,7 @@
 
 **共同开发者　[CanNyCat](https://github.com/CanNyCat17) × [WilliTourt](https://github.com/WilliTourt)**　·　AI 辅助开发　**OpenAI&nbsp;Codex**
 
-**现在可以按 [FT 分立方案](docs/FIRST_RUN.md)搭建和调试。** 下一步把供电、舵机通信和三路配电集成到一块 HAT 上，让第一次使用 RDK 的开发者也能按教程独立完成首次动作。
+**当前以 [2S 航模电池版](docs/CURRENT_PROTOTYPE.md) 为基础。** 现在可按 [FT 分立方案](docs/FIRST_RUN.md)复刻。为减少外挂和接线，正为完整的 RDK X5 设计一块集成降压、舵机通信和三路配电的专用 HAT。
 
 **15 轴集成** · **[24 章手册](docs/FULL_SOLUTION.md)** · **[软硬件开源](#本版资料)**
 
@@ -19,7 +19,7 @@
 **项目分工**
 
 - **CanNyCat** 主导方案选型、整机装配与 Linux/Python 控制程序开发，负责 RDK X5 适配、15 轴舵机与 IMU 联调、实机测试及开源维护。
-- **WilliTourt** 拟主导 X5 HAT 硬件设计、打样与调试，按需参与固件开发。双方共同验证和维护。
+- **WilliTourt** 负责 X5 HAT 硬件设计、打样与调试，按需参与固件开发。双方共同验证和维护。
 - **OpenAI&nbsp;Codex** 协助编写控制代码和测试用例，分析调试日志、排查问题、核对测试结果并整理复刻手册。
 
 查看[贡献者名单与致谢](CONTRIBUTIONS.md)。
@@ -37,7 +37,7 @@
 - **核对硬件差异**　对照[双电池配置](docs/PROTOTYPE_CONFIGURATION.md)与[单电源样机](docs/CURRENT_PROTOTYPE.md)。后者已验证 2S 航模电池与 5V UBEC 供电方案，行走结果分开记录。
 - **反馈复刻问题**　在 [Issues](https://github.com/CanNyCat17/rdk-x5-microduck/issues/new/choose) 或[地瓜社区原帖](https://forum.d-robotics.cc/t/topic/35728/1)附上版本、供电、失败步骤和脱敏日志。
 
-**2026-12-25｜[Hub 和新线束已完成实机验证](progress/2026-12-25/README.md)。** 已整理 [X5 HAT 接口评审稿 v0.2](docs/X5_HAT.md)，尚未打样。首板先验证 FT 版，再评估陆吾整机改装。
+**2026-12-25｜[Hub 和新线束已完成实机验证](progress/2026-12-25/README.md)。** CanNyCat 已把 [HAT 需求与接口说明](docs/X5_HAT.md)交给 WilliTourt，双方争取在 **2027 年 1 月 8 日前** 交接首版样板。先在 FT 版上实测，再评估陆吾改装。
 
 ## 版本与实机证据
 
