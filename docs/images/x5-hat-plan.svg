@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="444" viewBox="0 0 1080 444" role="img" aria-labelledby="title desc">
+<title id="title">X5 HAT 首版功能规划</title>
+<desc id="desc">保留完整 RDK X5。计划将外置 UBEC 的降压、微雪转接板的通信和成品 Hub 的配电功能集成到 HAT。FT 机型在同一总线上分为左腿 01 到 05、右腿 06 到 10、头颈及嘴 11 到 15。仅表示功能，不是接线图。</desc>
+<defs>
+  <linearGradient id="ice" x1="0" y1="0" x2="1" y2=".5"><stop stop-color="#f2f8fd"/><stop offset="1" stop-color="#e6f6f4"/></linearGradient>
+  <linearGradient id="ink" x2=".8" y2="1"><stop stop-color="#0b2139"/><stop offset="1" stop-color="#104562"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1.2" fill="#256287" opacity=".16"/></pattern>
+  <g id="part"><rect width="265" height="74" rx="13" fill="white" stroke="#c3dbe8" stroke-width="2"/></g>
+  <g id="join" stroke="#36778b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 0H53M44 -9L53 0L44 9"/></g>
+  <g id="port" stroke="#047769" stroke-width="3"><circle r="7" fill="#edffff"/><circle r="2" fill="#137d71"/></g>
+  <path id="set" d="M0 0H228" stroke="#75b7ba" stroke-width="1.6" stroke-dasharray="5 6" fill="none"/>
+</defs>
+<rect width="1080" height="444" rx="24" fill="url(#ice)"/>
+<rect width="1080" height="444" rx="24" fill="url(#dots)"/>
+<g font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <g font-size="30" font-weight="700" fill="#12314b">
+    <text x="36" y="57">现有分立模块</text>
+    <text x="388" y="57">自研 HAT 设计目标</text>
+    <text x="784" y="57">FT 三支路</text>
+  </g>
+  <g transform="translate(36 86)">
+    <use xlink:href="#part"/><use xlink:href="#part" y="92"/><use xlink:href="#part" y="184"/>
+    <g stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M42 13L23 42H36L30 60L54 31H40Z" fill="#ffce82" stroke="#ad5700"/>
+      <path d="M18 122H57L47 112M57 136H18L28 146" stroke="#155eaf"/>
+      <g stroke="#087c72"><path d="M20 221H35V205H54M35 221V237H54M35 221H54"/><path d="M16 217H22V225H16Z"/>
+        <path d="M52 202H58V208H52ZM52 218H58V224H52ZM52 234H58V240H52Z" fill="#98ebd3"/></g>
+    </g>
+    <g font-size="29" font-weight="600" fill="#183b58">
+      <text x="80" y="47">5V UBEC</text>
+      <text x="80" y="139">微雪转接板</text>
+      <text x="80" y="231">成品 Hub</text>
+    </g>
+    <use xlink:href="#join" x="277" y="37"/><use xlink:href="#join" x="277" y="129"/><use xlink:href="#join" x="277" y="221"/>
+  </g>
+  <g transform="translate(387 86)">
+    <rect width="304" height="258" rx="20" fill="url(#ink)"/>
+    <rect x="9" y="9" width="286" height="240" rx="14" fill="none" stroke="#7be7d5" stroke-dasharray="9 6" stroke-width="2"/>
+    <use xlink:href="#set" x="38" y="83"/><use xlink:href="#set" x="38" y="175"/>
+    <g font-size="31" font-weight="600" fill="#f0fffc" text-anchor="middle">
+      <text x="152" y="55">降压稳压</text>
+      <text x="152" y="139">总线通信</text>
+      <text x="152" y="223">舵机配电与分线</text>
+    </g>
+  </g>
+  <path d="M708 113H722V199Q722 215 706 215Q722 215 722 231V316H708M739 123H760M739 215H760M739 307H760" stroke="#15796f" stroke-width="3" fill="none"/>
+  <use xlink:href="#port" x="760" y="123"/><use xlink:href="#port" x="760" y="215"/><use xlink:href="#port" x="760" y="307"/>
+  <g font-family="Consolas,'Liberation Mono',monospace" fill="#006b61" font-size="29" font-weight="bold">
+    <text x="784" y="133">01–05</text><text x="784" y="225">06–10</text><text x="784" y="317">11–15</text>
+  </g>
+  <g fill="#12314b" font-size="29" font-weight="600">
+    <text x="899" y="133">左腿</text><text x="899" y="225">右腿</text><text x="899" y="317">头颈及嘴</text>
+  </g>
+  <path d="M36 370H1044" stroke="#b9d7e1" stroke-width="2"/>
+  <g transform="translate(44 393) skewX(-24)"><path d="M0 0H8V19H0Z" fill="#e9891c"/><path d="M13 0H21V19H13Z" fill="#087d72"/><path d="M26 0H34V19H26Z" fill="#4ebfb5"/></g>
+  <text x="99" y="413" font-size="26" font-weight="600" fill="#264966">保留完整 RDK X5　·　同一条舵机总线　·　仅示功能，接线以实物核验为准</text>
+</g>
+</svg>
