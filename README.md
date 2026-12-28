@@ -4,7 +4,7 @@
 
 **当前以 [2S 航模电池版](docs/CURRENT_PROTOTYPE.md) 为基础。** 现在可按 [FT 分立方案](docs/FIRST_RUN.md)复刻。为减少外挂和接线，正为完整的 RDK X5 设计一块集成降压、舵机通信和三路配电的专用 HAT。
 
-**15 轴集成** · **[24 章手册](docs/FULL_SOLUTION.md)** · **[软硬件开源](#本版资料)**
+**[X5 HAT 硬件进度](hardware/)** · **15 轴集成** · **[24 章手册](docs/FULL_SOLUTION.md)** · **[软硬件开源](#本版资料)**
 
 **组织 Fork** [D-Robotics](https://github.com/D-Robotics/rdk-x5-microduck) · [DevSucceed](https://github.com/DevSucceed/rdk-x5-microduck)<br>
 **社区收录** [Faceduck](https://thefaceduck.com/projects/rdk-x5-duck) · [Awesome&nbsp;Microduck](https://github.com/joeynyc/awesome-microduck#replicas-and-builds)
