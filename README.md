@@ -36,8 +36,8 @@
 <td width="50%" align="center" valign="top"><a href="ASSEMBLY.md"><img src="docs/assembly/ft_left_leg_reference.png" width="100%" alt="FT 左腿装配关系，点击查看装配教程"></a></td>
 </tr>
 <tr>
-<td align="center"><a href="#五条命令体验软件">控制台</a> · <a href="SIMULATION.md">仿真</a> · <a href="simulation/media/ft-joint-teaching.mp4">录像</a></td>
-<td align="center"><a href="docs/BUILD_CHECKLIST.md">检查表</a> · <a href="HARDWARE.md">接线</a> · <a href="docs/FIRST_RUN.md">运行</a></td>
+<td align="center"><a href="#五条命令体验软件">控制台</a> · <a href="SIMULATION.md">仿真</a><br><a href="simulation/media/ft-joint-teaching.mp4"><strong>仿真录像</strong></a></td>
+<td align="center"><a href="docs/BUILD_CHECKLIST.md">检查表</a> · <a href="HARDWARE.md">接线</a><br><a href="docs/FIRST_RUN.md"><strong>首次运行</strong></a></td>
 </tr>
 </table>
 
