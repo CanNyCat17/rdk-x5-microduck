@@ -80,7 +80,7 @@ class FeetechBus:
         self.trace = None
         self.trace_skip = {SYNC_READ, SYNC_WRITE}
         self._last = (None, None)
-        self.stats = {"tx": 0, "rx_ok": 0, "timeout": 0, "bad_checksum": 0, "bad_id": 0}
+        self.stats = {"tx": 0, "rx_ok": 0, "timeout": 0, "bad_checksum": 0, "bad_id": 0, "bad_length": 0}
 
     def close(self):
         self.ser.close()
@@ -128,6 +128,9 @@ class FeetechBus:
             raise BusTimeout(f"{who} 应答断在 ID/长度（收到 ff ff {hexs(rest)}）")
         sid, length = rest[0], rest[1]
         body = self.ser.read(length)
+        if length < 2:
+            self.stats["bad_length"] += 1
+            raise BusError(f"{who} 应答长度 {length} 不足以容纳状态和校验和")
         if len(body) < length:
             self.stats["timeout"] += 1
             raise BusTimeout(f"{who} 应答不完整：长度 {length} 只收到 {len(body)}（ff ff {hexs(rest + body)}）")
@@ -160,6 +163,7 @@ class FeetechBus:
             self._send(sid, READ, bytes([addr, n]))
             _, err, params = self._read_status(sid)
             if len(params) != n:
+                self.stats["bad_length"] += 1
                 raise BusError(f"id {sid} 读地址 {addr} 起 {n} 字节，只回了 {len(params)} 字节")
             return err, params
 
@@ -198,15 +202,28 @@ class FeetechBus:
 
     def sync_read(self, ids, addr, n):
         """返回 {id: (err, params) 或 None}，顺序按 ids。任何一颗超时不影响后面的。"""
-        out = {}
+        # RDK Duck：按回包 ID 归位。缺包、重复或长度异常均不沿用上轮反馈。
+        ids = tuple(ids)
+        out = dict.fromkeys(ids)
+        seen = set()
         with self._io:
             self._send(BROADCAST, SYNC_READ, bytes([addr, n]) + bytes(ids))
-            for sid in ids:
+            # 最多读取请求数量的帧，不为坏包或陌生 ID 无限延长本轮。
+            for _ in ids:
                 try:
-                    _, err, params = self._read_status(sid)
-                    out[sid] = (err, params) if len(params) == n else None
+                    sid, err, params = self._read_status()
                 except BusError:
-                    out[sid] = None
+                    continue
+                if sid not in out or sid in seen:
+                    self.stats["bad_id"] += 1
+                    if sid in seen:
+                        out[sid] = None
+                    continue
+                seen.add(sid)
+                if len(params) != n:
+                    self.stats["bad_length"] += 1
+                    continue
+                out[sid] = (err, params)
         return out
 
     def reboot(self, sid):

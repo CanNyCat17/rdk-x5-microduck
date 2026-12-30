@@ -6,6 +6,8 @@
 
 **10 月 23 日实机成功的是当时的完整集成与参数。这里的便携运行包从该实现提取，已做离线轨迹、算法和串口目标包对照，未在发布过程中新增实机试跑。** 参数不是所有复刻机器通用的标定值。连续多轮功能已完成软件检查，连续稳定行走仍需实物验证。
 
+[HAT 联调与 15 轴只读通信测试](#hat-联调与-15-轴只读通信测试)
+
 ## 无硬件快速预览
 
 需要 Python 3.10+。进入本目录，在自己的虚拟环境运行：
@@ -111,6 +113,52 @@ python runtime.py imu-check --robot .local/robot.json --seconds 8
 
 ## 来源与验证边界
 
-本包新增代码按根 [Apache-2.0](../LICENSE) 发布。`vendor/feetech.py` 来源于 [fanhao375/microduck-replica 的 tools/servo-web 实现](https://github.com/fanhao375/microduck-replica/tree/master/tools/servo-web)，保留上游归属与 Apache-2.0 许可。本修订仅将一处调试日志中的字节串先格式化再插入 f-string，使 Python 3.10/3.11 也能解析；协议、状态解码与动作指令不改。原文件 SHA 与改动说明见 [vendor/README.md](vendor/README.md)，许可见 [vendor/LICENSE](vendor/LICENSE)。结构、媒体及上游模型许可见 [NOTICE.md](../NOTICE.md)。
+本包新增代码按根 [Apache-2.0](../LICENSE) 发布。`vendor/feetech.py` 来源于 [fanhao375/microduck-replica 的 tools/servo-web 实现](https://github.com/fanhao375/microduck-replica/tree/master/tools/servo-web)，保留上游归属与 Apache-2.0 许可。早期兼容修订调整了调试日志的写法。当前开发版进一步修复同步回读的 ID 归位和异常帧处理，动作指令未改。原文件 SHA 与改动说明见 [vendor/README.md](vendor/README.md)，许可见 [vendor/LICENSE](vendor/LICENSE)。结构、媒体及上游模型许可见 [NOTICE.md](../NOTICE.md)。
 
 离线检查包括：400 帧增量和时间间隔与原候选一致；颈算法只改导入；同输入下原运行器与公开运行器 1/2/3/5 轮位置包逐字节一致；停止和故障不续跑；只读捕获无写；复位使能顺序；界面互斥、现场确认和同源访问。不是动力学或新实机稳定性验收。
+
+## HAT 联调与 15 轴只读通信测试
+
+这组工具面向 FT HD1910M，沿用 D 控制器的回读顺序。每轮向 01–10 号发一次同步读，再逐个读取 11–15 号。每轴从地址 40 读 26 字节。只允许这六种请求，不写位置、扭矩或配置。测试通信时不执行步态。
+
+### 先用电脑验证故障定位
+
+在 `software` 下安装依赖。以下命令不会打开串口，输出写入新的本地文件，重跑请更换文件名。
+
+```sh
+python -m pip install -r requirements-tested.txt
+python hat_bench.py simulate --setup discrete --out .local/ref.json
+python hat_bench.py simulate --setup hat --fault drop --axis 3 --every 5 --out .local/loss.json
+python hat_bench.py compare .local/ref.json .local/loss.json --out .local/demo.md
+```
+
+打开 `.local/demo.md`，第二组模拟应有 80 个完整轮次，左腿 03 缺 20 包，其余各轴缺 0 包。这里故意给第二组注入丢包，结果与板卡性能无关。模拟器生成串口字节，交给实际总线解析器处理。模拟耗时只统计本机处理时间。
+
+| --fault | 注入方式 | 可选 --axis |
+| --- | --- | --- |
+| none | 正常回包，默认值 | 1–15 |
+| drop | 不返回该轴的帧 | 1–15 |
+| checksum | 翻转校验位 | 1–15 |
+| length | 返回零长度异常帧 | 1–15 |
+| truncated | 末帧截断 | 10–15 |
+| reorder | 和下一个同步回包交换，10 号与 1 号交换 | 1–10 |
+| duplicate | 用下一个同步回包替换该轴，该轴与重复轴都记为缺失 | 1–10 |
+
+`--every N` 在第 N、2N、3N 等轮注入一次。默认每轮注入。正常模式不注入。
+
+### 样板到手后再采集
+
+先确认 FT 版编号、总线和串口，停止控制台、后台服务及其他串口程序。只在已完成单独上电验证、机械支撑可靠的样机上操作。本工具不控制扭矩，也不执行急停。参见[首板验收计划](../docs/X5_HAT.md)。
+
+分别在分立硬件和 HAT 装好后运行对应行。将端口和版本替换为实际值，用相同工况标记记录电池状态、负载、接线和软件版本。保留原始 JSON。不要把两次读取同一套硬件的结果标成不同方案。
+
+```sh
+python hat_bench.py stress --confirm-read-only --port /dev/ttyUSB0 --setup discrete --revision FT-hub --condition same-fixture-01 --rounds 1000 --period-ms 50 --out .local/discrete.json
+python hat_bench.py stress --confirm-read-only --port /dev/ttyUSB0 --setup hat --revision revA --condition same-fixture-01 --rounds 1000 --period-ms 50 --out .local/hat.json
+python hat_bench.py compare .local/discrete.json .local/hat.json --out .local/comparison.md
+```
+
+- 实机模式使用 1 Mbps、5 ms 读超时和独占串口，沿用控制器的默认锁目录。默认 100 轮，最多 10000 轮。周期为 1–1000 ms，默认 50 ms。超周期后不追发，不重试缺失反馈。故障参数仅适用于模拟。
+- 记录中保留每轮耗时、通信错误计数、各轴电压和温度、应答错误字节和状态寄存器。缺失或无效回复记为 null。同步读按实际 ID 归位，每轮最多尝试读取 10 帧，重复 ID 作废，未知 ID 丢弃。单轴读仍校验指定 ID。控制器的反馈不完整即停止逻辑保持不变。
+- 对比要求来源、工况标记、周期、波特率、轮数一致。工况标记由操作者核实。报告按 HAT 减分立给出差值。遥测最低电压、舵机温度无法说明母线瞬态、电流峰值、接头温升或带载步态表现，需另留仪器测量记录。
+- 离线复查运行 `python -m unittest discover -s tests -v` 和 `python runtime.py plan --cycles 5`。
